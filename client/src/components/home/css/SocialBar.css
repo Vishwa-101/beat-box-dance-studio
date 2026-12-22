@@ -1,0 +1,48 @@
+.social-bar-vertical {
+  position: fixed;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  z-index: 100;
+  background: #18b5dd;
+  border-radius: 0 12px 12px 0;
+  padding: 0.75rem 0.2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 2px 12px #0002;
+}
+
+.social-icon-vertical {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  margin: 0.2rem 0;
+  font-size: 1.5rem;
+  color: #fff;
+  border-radius: 50%;
+  background: transparent;
+  transition: background 0.2s, transform 0.2s;
+  text-decoration: none;
+}
+.social-icon-vertical:hover, .social-icon-vertical:focus {
+  background: rgba(255,255,255,0.16);
+  transform: scale(1.1);
+}
+
+@media (max-width: 700px) {
+  .social-bar-vertical {
+    top: unset;
+    bottom: 10px;
+    left: 10px;
+    transform: none;
+    flex-direction: row;
+    border-radius: 12px;
+    padding: 0.2rem 0.75rem;
+  }
+  .social-icon-vertical {
+    margin: 0 0.2rem;
+  }
+}

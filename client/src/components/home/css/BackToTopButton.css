@@ -1,0 +1,31 @@
+.back-to-top-btn {
+  position: fixed;
+  right: 2.2rem;
+  bottom: 90px; /* Adjust as needed to sit above the footer */
+  z-index: 100;
+  background: rgba(30, 174, 219, 0.65); /* Semi-transparent blue */
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  padding: 0.45em 0.55em;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.18);
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+  backdrop-filter: blur(2px);
+  outline: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.back-to-top-btn:hover,
+.back-to-top-btn:focus {
+  background: rgba(15, 160, 206, 0.85);
+  transform: scale(1.08);
+}
+
+.back-to-top-icon {
+  width: 22px;
+  height: 22px;
+  display: block;
+}

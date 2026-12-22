@@ -1,0 +1,154 @@
+.classes-root {
+  min-height: 100vh;
+  background: #f5f7fa;
+}
+
+/* Header */
+.classes-header {
+  background: #1EAEDB;
+  padding: 80px 0 80px 0;
+  margin-top: 64px;
+}
+.classes-header-content {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+.classes-header h1 {
+  color: #fff;
+  font-size: 2.7rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+.classes-header p {
+  color: #e0e7ef;
+  font-size: 1.2rem;
+  margin-top: 0;
+}
+
+/* Classes Grid */
+.classes-section {
+  background: #fff;
+  padding: 64px 0;
+}
+.classes-list {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+@media (min-width: 700px) {
+  .classes-list {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (min-width: 1050px) {
+  .classes-list {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+/* Class Card */
+.class-card {
+  background: #f8fafc;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(37,99,235,0.07);
+  transition: box-shadow 0.3s;
+  display: flex;
+  flex-direction: column;
+}
+.class-card:hover {
+  box-shadow: 0 4px 24px rgba(37,99,235,0.18);
+}
+.class-card-bar {
+  height: 8px;
+  background: #1EAEDB;
+  width: 100%;
+}
+.class-card-content {
+  padding: 28px 24px 24px 24px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.class-card-content h3 {
+  margin: 0 0 10px 0;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #222;
+}
+.class-description {
+  color: #555;
+  font-size: 1rem;
+  margin-bottom: 18px;
+}
+.class-details {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 16px;
+  margin-top: 12px;
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.detail-label {
+  font-weight: 600;
+  color: #1EAEDB;
+  margin-right: 8px;
+}
+
+/* Sign Up Button */
+.signup-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 11px 0;
+  background: #1EAEDB;
+  color: #fff;
+  font-size: 1.08rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.signup-btn:hover {
+  background: #1e40af;
+}
+
+/* Call to Action */
+.classes-cta {
+  background: #f8fafc;
+  padding: 64px 0;
+  text-align: center;
+}
+.cta-content {
+  max-width: 700px;
+  margin: 0 auto;
+}
+.cta-content h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 16px;
+  color: #222;
+}
+.cta-content p {
+  font-size: 1.13rem;
+  color: #444;
+  margin-bottom: 32px;
+}
+.cta-btn {
+  background: #1EAEDB;
+  color: #fff;
+  padding: 14px 36px;
+  border-radius: 6px;
+  font-size: 1.08rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.3s;
+  display: inline-block;
+}
+.cta-btn:hover {
+  background: #1e40af;
+}

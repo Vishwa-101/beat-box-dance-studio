@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="BeatBox Dance Studio placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f2937" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)" />
+  <circle cx="400" cy="255" r="56" fill="none" stroke="#38bdf8" stroke-width="6" />
+  <polygon points="384,230 384,280 426,255" fill="#38bdf8" />
+  <text x="400" y="365" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="600">
+    BeatBox Dance Studio
+  </text>
+  <text x="400" y="400" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="18">
+    Photo Coming Soon
+  </text>
+</svg>
